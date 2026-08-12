@@ -119,7 +119,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2011
+    "year": 2011,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "linear",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

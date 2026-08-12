@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2018
+    "year": 2018,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "arena",
+    "session_type": "match-based",
+    "player_structure": "asymmetric",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

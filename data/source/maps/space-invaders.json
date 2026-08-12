@@ -210,7 +210,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1978
+    "year": 1978,
+    "dimension": "2d",
+    "perspective": "fixed-camera",
+    "world_structure": "arena",
+    "session_type": "endless",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   },
   "relationships": {
     "genre_maps": [

@@ -254,5 +254,14 @@
       "Key Collect Rescue Objective",
       "Precision Platforming"
     ]
+  },
+  "context": {
+    "year": 1982,
+    "dimension": "2d",
+    "perspective": "fixed-camera",
+    "world_structure": "stage-based",
+    "session_type": "endless",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   }
 }

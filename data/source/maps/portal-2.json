@@ -96,7 +96,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2011
+    "year": 2011,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "linear",
+    "session_type": "campaign",
+    "player_structure": "mixed",
+    "monetization": "premium"
   },
   "design_intent": {
     "player_fantasy": "Experience Portal 2 through its core puzzle loop.",

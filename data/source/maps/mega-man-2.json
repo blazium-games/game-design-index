@@ -438,5 +438,14 @@
       "id": "strategy",
       "label": "Strategy"
     }
-  ]
+  ],
+  "context": {
+    "year": 1988,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
+  }
 }

@@ -216,7 +216,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1982
+    "year": 1982,
+    "dimension": "2.5d",
+    "perspective": "isometric",
+    "world_structure": "linear",
+    "session_type": "endless",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

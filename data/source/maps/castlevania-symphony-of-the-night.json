@@ -372,5 +372,14 @@
       "id": "strategy",
       "label": "Strategy"
     }
-  ]
+  ],
+  "context": {
+    "year": 1997,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "interconnected",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
+  }
 }

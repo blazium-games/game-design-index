@@ -105,7 +105,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2019
+    "year": 2019,
+    "dimension": "3d",
+    "perspective": "vr",
+    "world_structure": "stage-based",
+    "session_type": "session-based",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

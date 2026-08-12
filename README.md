@@ -6,7 +6,7 @@
 
 **An open, MIT-licensed index of video game mechanics and gameplay decomposition.**
 
-Browse **1,389 gameplay maps**, **248 reusable mechanics**, and **16 genre recipes**. Use the static JSON API or in-page **WebMCP** tools for AI agents.
+Browse **1,401 gameplay maps**, **248 reusable mechanics**, and **28 genre recipes**. Use the static JSON API or in-page **WebMCP** tools for AI agents.
 
 | | |
 |---|---|

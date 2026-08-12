@@ -243,7 +243,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2004
+    "year": 2004,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "overworld-and-dungeons",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [

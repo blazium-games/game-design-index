@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2005
+    "year": 2012,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "arena",
+    "session_type": "match-based",
+    "player_structure": "competitive",
+    "monetization": "free_to_play"
   },
   "design_intent": {
     "design_pillars": [

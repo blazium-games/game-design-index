@@ -127,8 +127,8 @@
     "field.map.context": {
       "category": "map",
       "title": "Context",
-      "short": "Dimension, perspective, platforms, session type.",
-      "long": "Situates the map for filters and agent briefs.",
+      "short": "Dimension, perspective, world structure, session type, player structure, monetization.",
+      "long": "Situates the map for filters and agent briefs. player_structure captures the primary player arrangement (single_player, local_coop, online_coop, competitive, mmo, asymmetric, mixed); monetization captures the business model (premium, free_to_play, subscription, arcade, dlc_expansion, season_pass).",
       "schemaRef": "gameplay-map.schema.json#context"
     },
     "field.map.design_intent": {

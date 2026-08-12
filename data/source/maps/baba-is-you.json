@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2005
+    "year": 2019,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

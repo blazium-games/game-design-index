@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2016
+    "year": 2016,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "open-world",
+    "session_type": "open-ended",
+    "player_structure": "mixed",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

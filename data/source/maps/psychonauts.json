@@ -35,11 +35,11 @@
     {
       "mechanic_slug": "ability-gated-exploration",
       "role": "signature",
-      "map_notes": "Each mind level introduces unique rules\u2014time, gravity, theater, milkman conspiracy.",
+      "map_notes": "Each mind level introduces unique rules—time, gravity, theater, milkman conspiracy.",
       "domain": "progression",
       "phase": "early",
       "weight": 5,
-      "expression": "Each mind level introduces unique rules\u2014time, gravity, theater, milkman conspiracy."
+      "expression": "Each mind level introduces unique rules—time, gravity, theater, milkman conspiracy."
     },
     {
       "mechanic_slug": "hub-world-stage-gates",
@@ -221,7 +221,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2005
+    "year": 2005,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "hub-and-spoke",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [

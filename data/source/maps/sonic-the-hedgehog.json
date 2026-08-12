@@ -287,5 +287,14 @@
       "Loop Geometry Traversal",
       "Spin Attack Combat"
     ]
+  },
+  "context": {
+    "year": 1991,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   }
 }

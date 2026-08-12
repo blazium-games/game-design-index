@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2017
+    "year": 2017,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "open-world",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

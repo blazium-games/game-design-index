@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2018
+    "year": 2018,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

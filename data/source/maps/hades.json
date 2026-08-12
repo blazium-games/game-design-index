@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2020
+    "year": 2020,
+    "dimension": "2.5d",
+    "perspective": "isometric",
+    "world_structure": "procedural",
+    "session_type": "run-based",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

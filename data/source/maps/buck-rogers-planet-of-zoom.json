@@ -215,7 +215,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1982
+    "year": 1982,
+    "dimension": "2.5d",
+    "perspective": "third-person",
+    "world_structure": "linear",
+    "session_type": "session-based",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   },
   "relationships": {
     "genre_maps": [

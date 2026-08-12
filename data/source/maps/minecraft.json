@@ -123,7 +123,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2011
+    "year": 2011,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "procedural",
+    "session_type": "open-ended",
+    "player_structure": "mixed",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

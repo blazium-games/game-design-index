@@ -209,7 +209,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1995
+    "year": 1995,
+    "dimension": "2.5d",
+    "perspective": "top-down",
+    "world_structure": "linear",
+    "session_type": "session-based",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   },
   "relationships": {
     "influence_slugs": [

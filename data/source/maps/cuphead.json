@@ -331,5 +331,14 @@
       "Boss Rush Progression",
       "Projectile Pattern Enemy Design"
     ]
+  },
+  "context": {
+    "year": 2017,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "local_coop",
+    "monetization": "premium"
   }
 }

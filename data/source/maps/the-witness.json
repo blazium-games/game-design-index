@@ -96,7 +96,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2005
+    "year": 2016,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "open-world",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

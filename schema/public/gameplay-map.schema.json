@@ -59,7 +59,15 @@
           "additionalProperties": false
         },
         "session_type": { "type": "string" },
-        "world_structure": { "type": "string" }
+        "world_structure": { "type": "string" },
+        "player_structure": {
+          "type": "string",
+          "enum": ["single_player", "local_coop", "online_coop", "competitive", "mmo", "asymmetric", "mixed"]
+        },
+        "monetization": {
+          "type": "string",
+          "enum": ["premium", "free_to_play", "subscription", "arcade", "dlc_expansion", "season_pass"]
+        }
       },
       "additionalProperties": false
     },

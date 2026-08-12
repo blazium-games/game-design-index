@@ -432,5 +432,14 @@
       "Ability Gated Exploration",
       "Decoupled Aim Control"
     ]
+  },
+  "context": {
+    "year": 2024,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "interconnected",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   }
 }
