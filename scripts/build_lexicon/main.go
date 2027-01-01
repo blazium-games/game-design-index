@@ -124,7 +124,7 @@ func buildEntries() map[string]entry {
 
 	// Map fields
 	add("field.map.narrative", entry{Category: "map", Title: "Narrative", Short: "Description, core loop, skills tested, pillars.", Long: "Human-facing story of the game or genre recipe.", SchemaRef: "gameplay-map.schema.json#narrative"})
-	add("field.map.context", entry{Category: "map", Title: "Context", Short: "Dimension, perspective, platforms, session type.", Long: "Situates the map for filters and agent briefs.", SchemaRef: "gameplay-map.schema.json#context"})
+	add("field.map.context", entry{Category: "map", Title: "Context", Short: "Dimension, perspective, world structure, session type, player structure, monetization.", Long: "Situates the map for filters and agent briefs. player_structure captures the primary player arrangement (single_player, local_coop, online_coop, competitive, mmo, asymmetric, mixed); monetization captures the business model (premium, free_to_play, subscription, arcade, dlc_expansion, season_pass).", SchemaRef: "gameplay-map.schema.json#context"})
 	add("field.map.systems", entry{Category: "map", Title: "Systems", Short: "Failure model, economy, pacing, loop phases.", Long: "High-level system characterization for GDD seeds.", SchemaRef: "gameplay-map.schema.json#systems"})
 	add("field.map.gdd_outline", entry{Category: "map", Title: "GDD outline (field)", Short: "Structured GDD sections on the map.", Long: "overview, core_loop, goals, constraints, and system notes.", Related: []string{"gdd-outline"}, SchemaRef: "gameplay-map.schema.json#gdd_outline"})
 	add("field.map.variants", entry{Category: "map", Title: "Variants", Short: "Alternate rule sets or difficulty modes.", Long: "Label, notes, and signature add/drop lists.", SchemaRef: "gameplay-map.schema.json#variants"})
@@ -154,21 +154,21 @@ func buildEntries() map[string]entry {
 
 	// Section help keys
 	sections := map[string]entry{
-		"section.map.description":        {Category: "map", Title: "Description section", Short: "Overview and core loop narrative.", Long: "Primary human-readable summary of the game or genre recipe."},
-		"section.map.context":            {Category: "map", Title: "Context section", Short: "Platform, dimension, perspective metadata.", Long: "Situates the title for agents and filters."},
-		"section.map.signatures":         {Category: "map", Title: "Signature mechanics section", Short: "Headline mechanic links.", Long: "Quick navigation to defining mechanics.", Related: []string{"signature-gameplay"}},
-		"section.map.mechanics":          {Category: "map", Title: "Mechanic bindings section", Short: "Full binding table.", Long: "Role, phase, domain, and notes per mechanic.", Related: []string{"field.map.mechanics.role"}},
-		"section.map.variables":          {Category: "map", Title: "Variable bindings section", Short: "Variables used on this map.", Long: "Role and expression per variable binding."},
-		"section.map.ui-menus":           {Category: "map", Title: "UI menu bindings section", Short: "Menus used on this map.", Long: "Role and notes per menu binding."},
-		"section.map.gdd-outline":        {Category: "map", Title: "GDD outline section", Short: "Structured GDD seed.", Long: "Exportable sections for briefs and agents.", Related: []string{"gdd-outline"}},
-		"section.map.systems":            {Category: "map", Title: "Systems section", Short: "Failure, economy, pacing.", Long: "High-level system characterization.", Related: []string{"field.map.systems"}},
-		"section.map.variants":           {Category: "map", Title: "Variants section", Short: "Alternate modes.", Long: "Optional rule variants for the same map."},
-		"section.mechanic.summary":       {Category: "mechanic", Title: "Summary section", Short: "Mechanic definition.", Long: "Core description of the reusable mechanic."},
-		"section.mechanic.design-guidance": {Category: "mechanic", Title: "Design guidance section", Short: "When and how to apply.", Long: "Pedagogy for designers and agents.", Related: []string{"field.mechanic.design_guidance"}},
-		"section.mechanic.agent-context": {Category: "mechanic", Title: "Agent context section", Short: "AI prompts and checklist.", Long: "Agent-facing enrichment.", Related: []string{"agent-context"}},
+		"section.map.description":           {Category: "map", Title: "Description section", Short: "Overview and core loop narrative.", Long: "Primary human-readable summary of the game or genre recipe."},
+		"section.map.context":               {Category: "map", Title: "Context section", Short: "Platform, dimension, perspective metadata.", Long: "Situates the title for agents and filters."},
+		"section.map.signatures":            {Category: "map", Title: "Signature mechanics section", Short: "Headline mechanic links.", Long: "Quick navigation to defining mechanics.", Related: []string{"signature-gameplay"}},
+		"section.map.mechanics":             {Category: "map", Title: "Mechanic bindings section", Short: "Full binding table.", Long: "Role, phase, domain, and notes per mechanic.", Related: []string{"field.map.mechanics.role"}},
+		"section.map.variables":             {Category: "map", Title: "Variable bindings section", Short: "Variables used on this map.", Long: "Role and expression per variable binding."},
+		"section.map.ui-menus":              {Category: "map", Title: "UI menu bindings section", Short: "Menus used on this map.", Long: "Role and notes per menu binding."},
+		"section.map.gdd-outline":           {Category: "map", Title: "GDD outline section", Short: "Structured GDD seed.", Long: "Exportable sections for briefs and agents.", Related: []string{"gdd-outline"}},
+		"section.map.systems":               {Category: "map", Title: "Systems section", Short: "Failure, economy, pacing.", Long: "High-level system characterization.", Related: []string{"field.map.systems"}},
+		"section.map.variants":              {Category: "map", Title: "Variants section", Short: "Alternate modes.", Long: "Optional rule variants for the same map."},
+		"section.mechanic.summary":          {Category: "mechanic", Title: "Summary section", Short: "Mechanic definition.", Long: "Core description of the reusable mechanic."},
+		"section.mechanic.design-guidance":  {Category: "mechanic", Title: "Design guidance section", Short: "When and how to apply.", Long: "Pedagogy for designers and agents.", Related: []string{"field.mechanic.design_guidance"}},
+		"section.mechanic.agent-context":    {Category: "mechanic", Title: "Agent context section", Short: "AI prompts and checklist.", Long: "Agent-facing enrichment.", Related: []string{"agent-context"}},
 		"section.variable.shared-rationale": {Category: "variable", Title: "Shared rationale section", Short: "Cross-game why.", Long: "Required enrichment field for variables."},
-		"section.skill.learning-outcome": {Category: "skill", Title: "Learning outcome section", Short: "Skill training goal.", Long: "What players learn through related mechanics."},
-		"section.analytics.enrichment":   {Category: "process", Title: "Enrichment coverage", Short: "Percent of catalog with pedagogy complete.", Long: "Analytics metrics for mechanics, skills, variables, and menus.", Related: []string{"enrichment"}},
+		"section.skill.learning-outcome":    {Category: "skill", Title: "Learning outcome section", Short: "Skill training goal.", Long: "What players learn through related mechanics."},
+		"section.analytics.enrichment":      {Category: "process", Title: "Enrichment coverage", Short: "Percent of catalog with pedagogy complete.", Long: "Analytics metrics for mechanics, skills, variables, and menus.", Related: []string{"enrichment"}},
 	}
 	for k, v := range sections {
 		e[k] = v

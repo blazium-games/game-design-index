@@ -293,5 +293,14 @@
       "Combo Chain System",
       "Round Based Health Duel"
     ]
+  },
+  "context": {
+    "year": 1992,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "arena",
+    "session_type": "match-based",
+    "player_structure": "competitive",
+    "monetization": "arcade"
   }
 }

@@ -216,7 +216,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1993
+    "year": 1993,
+    "dimension": "2.5d",
+    "perspective": "top-down",
+    "world_structure": "linear",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [

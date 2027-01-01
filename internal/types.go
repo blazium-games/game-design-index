@@ -223,6 +223,12 @@ type MapContext struct {
 	PlayerCount    *PlayerCount `json:"player_count,omitempty"`
 	SessionType    string       `json:"session_type,omitempty"`
 	WorldStructure string       `json:"world_structure,omitempty"`
+	// PlayerStructure describes the primary player arrangement:
+	// single_player, local_coop, online_coop, competitive, mmo, asymmetric, or mixed.
+	PlayerStructure string `json:"player_structure,omitempty"`
+	// Monetization describes the primary business model:
+	// premium, free_to_play, subscription, arcade, dlc_expansion, or season_pass.
+	Monetization string `json:"monetization,omitempty"`
 }
 
 type MapMetadata struct {
@@ -465,11 +471,11 @@ type UIMenusCatalog struct {
 type SkillCategory string
 
 const (
-	SkillMotor      SkillCategory = "motor"
-	SkillCognitive  SkillCategory = "cognitive"
-	SkillStrategic  SkillCategory = "strategic"
-	SkillSocial     SkillCategory = "social"
-	SkillCreative   SkillCategory = "creative"
+	SkillMotor     SkillCategory = "motor"
+	SkillCognitive SkillCategory = "cognitive"
+	SkillStrategic SkillCategory = "strategic"
+	SkillSocial    SkillCategory = "social"
+	SkillCreative  SkillCategory = "creative"
 )
 
 type DesignSkill struct {

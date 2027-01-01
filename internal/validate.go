@@ -205,6 +205,26 @@ func validateRole(label string, r MechanicRole) error {
 	}
 }
 
+// validateMapContext checks the closed option sets on map context. The legacy
+// free-form fields (perspective, dimension, session_type, world_structure) are
+// intentionally not enum-checked to keep existing genre-recipe values valid.
+func validateMapContext(label string, c *MapContext) error {
+	if c == nil {
+		return nil
+	}
+	switch c.PlayerStructure {
+	case "", "single_player", "local_coop", "online_coop", "competitive", "mmo", "asymmetric", "mixed":
+	default:
+		return fmt.Errorf("%s: invalid context.player_structure %q", label, c.PlayerStructure)
+	}
+	switch c.Monetization {
+	case "", "premium", "free_to_play", "subscription", "arcade", "dlc_expansion", "season_pass":
+	default:
+		return fmt.Errorf("%s: invalid context.monetization %q", label, c.Monetization)
+	}
+	return nil
+}
+
 func validateGameplayMap(m GameplayMap) error {
 	label := m.Slug
 	if label == "" {
@@ -233,6 +253,9 @@ func validateGameplayMap(m GameplayMap) error {
 	}
 	if m.Narrative.Description == "" {
 		return fmt.Errorf("%s: narrative.description is required", label)
+	}
+	if err := validateMapContext(label, m.Context); err != nil {
+		return err
 	}
 	if len(m.Mechanics) == 0 {
 		return fmt.Errorf("%s: at least one mechanic binding is required", label)

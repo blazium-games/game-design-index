@@ -214,7 +214,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1983
+    "year": 1983,
+    "dimension": "2.5d",
+    "perspective": "third-person",
+    "world_structure": "linear",
+    "session_type": "endless",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   },
   "relationships": {
     "influence_slugs": [

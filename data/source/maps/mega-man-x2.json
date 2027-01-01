@@ -364,5 +364,14 @@
       "relationship": "combines_with",
       "notes": "Weakness weapons share ammo economy pressure."
     }
-  ]
+  ],
+  "context": {
+    "year": 1994,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
+  }
 }

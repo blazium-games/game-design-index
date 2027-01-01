@@ -207,7 +207,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1984
+    "year": 1984,
+    "dimension": "2d",
+    "perspective": "first-person",
+    "world_structure": "stage-based",
+    "session_type": "session-based",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

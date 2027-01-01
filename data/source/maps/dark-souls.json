@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 2011
+    "year": 2011,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "interconnected",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

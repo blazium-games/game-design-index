@@ -96,7 +96,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2007
+    "year": 2007,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "linear",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "player_fantasy": "Experience Portal through its core puzzle loop.",

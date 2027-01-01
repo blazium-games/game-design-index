@@ -123,7 +123,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2011
+    "year": 2011,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "procedural",
+    "session_type": "open-ended",
+    "player_structure": "mixed",
+    "monetization": "premium"
   },
   "design_intent": {
     "player_fantasy": "Experience Terraria through its core sandbox loop.",

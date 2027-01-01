@@ -131,7 +131,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2012
+    "year": 2012,
+    "dimension": "3d",
+    "perspective": "isometric",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

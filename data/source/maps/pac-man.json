@@ -207,7 +207,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1980
+    "year": 1980,
+    "dimension": "2d",
+    "perspective": "top-down",
+    "world_structure": "arena",
+    "session_type": "endless",
+    "player_structure": "single_player",
+    "monetization": "arcade"
   },
   "relationships": {
     "influence_slugs": [

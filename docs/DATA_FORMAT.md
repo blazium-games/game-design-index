@@ -27,6 +27,21 @@ Neutral field guide for contributors to the Game Design Index. For in-depth defi
 | `gdd_outline` | no | GDD seed: `overview`, `core_loop`, `player_goals[]`, `constraints[]`, `progression_notes`, `combat_notes`, `economy_notes` |
 | `mechanic_relationships[]` | no | Map-local edges: `from_mechanic`, `to_mechanic`, `relationship`, `notes` |
 | `skill_slugs[]` | no | Structured refs to `library/skills.json` (keep `narrative.skills_tested[]` for display) |
+| `context` | no | Structured game context — see below |
+
+### Context (`context`)
+
+All fields optional. Canonical values (recommended for the four legacy free-form fields, enforced for the two enum fields):
+
+| Field | Values |
+|-------|--------|
+| `year` | Release year (integer) |
+| `dimension` | `2d`, `3d`, `2.5d`, `mixed`, `text` |
+| `perspective` | `first-person`, `third-person`, `top-down`, `side-view`, `isometric`, `fixed-camera`, `vr`, `mixed`, `varies` |
+| `world_structure` | `linear`, `stage-based`, `hub-and-spoke`, `open-world`, `interconnected`, `procedural`, `arena`, `overworld-and-dungeons`, `varies` |
+| `session_type` | `campaign`, `run-based`, `match-based`, `session-based`, `endless`, `open-ended`, `varies` |
+| `player_structure` | `single_player`, `local_coop`, `online_coop`, `competitive`, `mmo`, `asymmetric`, `mixed` (enum, validated) |
+| `monetization` | `premium`, `free_to_play`, `subscription`, `arcade`, `dlc_expansion`, `season_pass` (enum, validated) |
 
 ### Binding roles
 

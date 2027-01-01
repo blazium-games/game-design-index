@@ -240,7 +240,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2000
+    "year": 2000,
+    "dimension": "3d",
+    "perspective": "fixed-camera",
+    "world_structure": "overworld-and-dungeons",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [

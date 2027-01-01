@@ -120,7 +120,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2018
+    "year": 2018,
+    "dimension": "3d",
+    "perspective": "first-person",
+    "world_structure": "open-world",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "genre_maps": [

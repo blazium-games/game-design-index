@@ -210,7 +210,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 2006
+    "year": 2006,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "hub-and-spoke",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [

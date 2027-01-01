@@ -1,6 +1,12 @@
 {
   "context": {
-    "year": 1998
+    "year": 1998,
+    "dimension": "3d",
+    "perspective": "third-person",
+    "world_structure": "hub-and-spoke",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "design_intent": {
     "design_pillars": [

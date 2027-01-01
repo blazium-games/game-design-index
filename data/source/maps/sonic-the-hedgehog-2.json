@@ -230,7 +230,13 @@
     "quality_tier": "curated"
   },
   "context": {
-    "year": 1992
+    "year": 1992,
+    "dimension": "2d",
+    "perspective": "side-view",
+    "world_structure": "stage-based",
+    "session_type": "campaign",
+    "player_structure": "single_player",
+    "monetization": "premium"
   },
   "relationships": {
     "influence_slugs": [
